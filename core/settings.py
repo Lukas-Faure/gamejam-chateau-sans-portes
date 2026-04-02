@@ -1,0 +1,19 @@
+class Settings:
+    GAME_TITLE = "Le Château sans Portes"
+    GAME_FOLDER_NAME = "LeChateauSansPortes"
+    MENU_SCREEN_WIDTH = 1280
+    MENU_SCREEN_HEIGHT = 720
+    GAME_SCREEN_WIDTH = 720
+    GAME_SCREEN_HEIGHT = 720
+    FPS = 60
+    DEBUG_MODE = False
+    SPAWN_PLAYER_X = 2538
+    SPAWN_PLAYER_Y = 190
+    LAYER_OF_MAP = 1
+
+    BLACK = (0, 0, 0)
+    WHITE = (255, 255, 255)
+    BACKGROUND_COLOR = (30, 30, 30)
+    MENU_FONT_SIZE = 48
+    MENU_BUTTON_HEIGHT = 60
+    MENU_BUTTON_SPACING = 20
